@@ -1,0 +1,12 @@
+category_id,category_name,parent_id
+C001,Electronics,
+C002,Home & Living,
+C003,Sports & Outdoors,
+C004,Books,
+C101,Smartphones,C001
+C102,Laptops,C001
+C103,Accessories,C001
+C201,Kitchen,C002
+C202,Furniture,C002
+C301,Fitness,C003
+C302,Outdoor Gear,C003

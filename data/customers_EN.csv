@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,email,city,age,registration_date,total_spent,order_count,vip
+CU0001,Tomáš,Novák,customer1@email.cz,Kladno,35,2021-05-16,5400960.0,70,False
+CU0002,Tomáš,Pokorný,customer2@email.cz,Kladno,75,2023-01-21,5818710.0,71,False
+CU0003,Anna,Novák,customer3@email.cz,Prague,23,2021-03-23,4780440.0,61,False
+CU0004,Martina,Novák,customer4@email.cz,Pardubice,30,2023-08-23,6417800.0,79,False
+CU0005,Anna,Dvořák,customer5@email.cz,Ceske Budejovice,55,2021-07-23,4266657.0,61,True
+CU0006,Martin,Marek,customer6@email.cz,Hradec Kralove,39,2021-07-23,4759480.0,67,False
+CU0007,Marie,Svoboda,customer7@email.cz,Brno,42,2020-07-17,6136350.0,71,False
+CU0008,Jana,Němec,customer8@email.cz,Liberec,69,2020-03-29,3636820.0,57,False
+CU0009,Kateřina,Svoboda,customer9@email.cz,Frydek-Mistek,42,2020-06-10,4030830.0,56,False
+CU0010,Martina,Jelínek,customer10@email.cz,Opava,41,2023-03-28,4039120.0,65,False
+CU0011,Pavel,Novák,customer11@email.cz,Havirov,32,2021-08-15,6052536.0,73,True
+CU0012,Tomáš,Kučera,customer12@email.cz,Liberec,47,2023-07-25,4920579.0,66,True
+CU0013,Jana,Procházka,customer13@email.cz,Pilsen,60,2021-06-30,5264240.0,63,False
+CU0014,Pavel,Němec,customer14@email.cz,Havirov,28,2022-12-29,5642440.0,76,False
+CU0015,Martin,Veselý,customer15@email.cz,Hradec Kralove,35,2023-08-03,4327460.0,62,False
+CU0016,Lukáš,Pokorný,customer16@email.cz,Olomouc,71,2020-04-24,5391150.0,67,False
+CU0017,Petr,Pospíšil,customer17@email.cz,Olomouc,43,2021-07-02,4921700.0,65,False
+CU0018,Lenka,Jelínek,customer18@email.cz,Kladno,38,2021-03-11,6171550.0,73,False
+CU0019,Eva,Jelínek,customer19@email.cz,Frydek-Mistek,59,2022-07-28,5214630.0,58,False
+CU0020,Jiří,Dvořák,customer20@email.cz,Kladno,53,2023-01-08,5554770.0,66,False
+CU0021,Lenka,Kučera,customer21@email.cz,Frydek-Mistek,55,2022-03-28,5732060.0,68,False
+CU0022,Jiří,Horák,customer22@email.cz,Ceske Budejovice,23,2020-04-06,5653737.0,69,True
+CU0023,Martin,Pospíšil,customer23@email.cz,Havirov,45,2023-05-06,5429560.0,68,False
+CU0024,Eva,Němec,customer24@email.cz,Ceske Budejovice,51,2021-05-29,4660488.0,64,True
+CU0025,Tomáš,Pokorný,customer25@email.cz,Frydek-Mistek,52,2021-06-30,4682560.0,71,False
+CU0026,Marie,Svoboda,customer26@email.cz,Liberec,45,2020-11-19,3515680.0,55,False
+CU0027,David,Horák,customer27@email.cz,Most,29,2022-11-05,5896160.0,67,False
+CU0028,Lucie,Němec,customer28@email.cz,Pilsen,27,2022-02-04,5008950.0,59,False
+CU0029,Kateřina,Pospíšil,customer29@email.cz,Frydek-Mistek,51,2020-01-02,4572640.0,64,False
+CU0030,Hana,Novák,customer30@email.cz,Brno,41,2021-09-21,4917210.0,71,False
+CU0031,Lukáš,Jelínek,customer31@email.cz,Zlin,23,2020-06-24,4934280.0,69,False
+CU0032,Pavel,Pospíšil,customer32@email.cz,Pardubice,67,2020-09-14,5411260.0,67,False
+CU0033,Hana,Horák,customer33@email.cz,Ostrava,34,2022-12-16,5452920.0,71,False
+CU0034,Josef,Jelínek,customer34@email.cz,Pardubice,66,2021-02-15,5103210.0,82,False
+CU0035,Eva,Pokorný,customer35@email.cz,Havirov,41,2022-06-16,5986750.0,71,False
+CU0036,Tomáš,Dvořák,customer36@email.cz,Pilsen,22,2021-11-23,5871800.0,61,False
+CU0037,Kateřina,Dvořák,customer37@email.cz,Zlin,32,2020-01-15,4850690.0,54,False
+CU0038,Petr,Dvořák,customer38@email.cz,Brno,75,2020-03-05,3642228.0,49,True
+CU0039,Lucie,Dvořák,customer39@email.cz,Liberec,60,2022-09-21,5918830.0,73,False
+CU0040,Jiří,Marek,customer40@email.cz,Frydek-Mistek,74,2023-03-15,5422320.0,67,False
+CU0041,Lukáš,Pospíšil,customer41@email.cz,Ceske Budejovice,69,2022-04-13,6137530.0,79,False
+CU0042,Tomáš,Pokorný,customer42@email.cz,Hradec Kralove,40,2022-05-17,6136150.0,71,False
+CU0043,Petr,Pokorný,customer43@email.cz,Havirov,59,2020-07-20,4353500.0,58,False
+CU0044,Marie,Pospíšil,customer44@email.cz,Opava,24,2021-05-24,5953310.0,77,False
+CU0045,Kateřina,Veselý,customer45@email.cz,Ostrava,45,2021-01-10,3913440.0,58,False
+CU0046,Lukáš,Král,customer46@email.cz,Frydek-Mistek,22,2022-06-26,3729105.0,51,True
+CU0047,Petr,Pokorný,customer47@email.cz,Pardubice,71,2020-01-31,4359402.0,73,True
+CU0048,Martin,Kučera,customer48@email.cz,Ceske Budejovice,48,2021-03-13,4543605.0,72,True
+CU0049,Martin,Kučera,customer49@email.cz,Prague,42,2021-06-27,5208130.0,68,False
+CU0050,Jakub,Kučera,customer50@email.cz,Kladno,64,2023-02-12,5011930.0,59,False
+CU0051,Hana,Novotný,customer51@email.cz,Pilsen,36,2021-03-21,5159394.0,65,True
+CU0052,Marie,Novák,customer52@email.cz,Prague,55,2022-09-03,4385840.0,63,False
+CU0053,Lucie,Novotný,customer53@email.cz,Prague,50,2020-06-13,4492728.0,67,True
+CU0054,Martina,Svoboda,customer54@email.cz,Havirov,73,2021-04-26,6080340.0,65,False
+CU0055,Lenka,Dvořák,customer55@email.cz,Zlin,56,2020-03-22,5495290.0,73,False
+CU0056,Anna,Pokorný,customer56@email.cz,Zlin,54,2022-12-06,4823890.0,67,False
+CU0057,David,Dvořák,customer57@email.cz,Havirov,63,2021-10-05,4494540.0,67,False
+CU0058,Eva,Novotný,customer58@email.cz,Havirov,59,2021-09-06,6258770.0,77,False
+CU0059,Pavel,Novák,customer59@email.cz,Ceske Budejovice,57,2023-02-27,5953185.0,77,True
+CU0060,Kateřina,Dvořák,customer60@email.cz,Pardubice,34,2020-09-28,5847948.0,77,True
+CU0061,Lukáš,Procházka,customer61@email.cz,Liberec,28,2022-06-16,5047700.0,59,False
+CU0062,Martina,Pospíšil,customer62@email.cz,Havirov,51,2020-01-17,5584570.0,63,False
+CU0063,Kateřina,Černý,customer63@email.cz,Frydek-Mistek,60,2020-07-31,4996674.0,68,True
+CU0064,David,Svoboda,customer64@email.cz,Frydek-Mistek,24,2023-02-07,4785480.0,71,False
+CU0065,Jakub,Němec,customer65@email.cz,Pilsen,63,2021-12-03,4606050.0,62,False
+CU0066,David,Horák,customer66@email.cz,Ceske Budejovice,34,2020-04-14,4827970.0,69,False
+CU0067,Anna,Král,customer67@email.cz,Liberec,20,2020-01-08,5293840.0,69,False
+CU0068,Jiří,Pokorný,customer68@email.cz,Liberec,28,2022-06-23,6079910.0,71,False
+CU0069,Anna,Horák,customer69@email.cz,Prague,25,2020-06-03,4258872.0,62,True
+CU0070,Kateřina,Novák,customer70@email.cz,Opava,41,2023-04-07,6325750.0,68,False
+CU0071,Anna,Novotný,customer71@email.cz,Prague,37,2022-01-16,5117823.0,60,True
+CU0072,Jana,Dvořák,customer72@email.cz,Havirov,33,2023-09-27,4713000.0,51,False
+CU0073,Kateřina,Jelínek,customer73@email.cz,Opava,44,2023-06-25,7359660.0,87,False
+CU0074,Lukáš,Král,customer74@email.cz,Ostrava,69,2020-12-28,4222044.0,62,True
+CU0075,Martin,Marek,customer75@email.cz,Frydek-Mistek,39,2022-04-23,3556746.0,56,True
+CU0076,David,Novotný,customer76@email.cz,Most,62,2020-08-09,6305260.0,78,False
+CU0077,Petr,Král,customer77@email.cz,Ceske Budejovice,32,2021-02-12,5990960.0,73,False
+CU0078,Jana,Černý,customer78@email.cz,Opava,68,2021-04-11,6055890.0,67,False
+CU0079,Josef,Kučera,customer79@email.cz,Olomouc,35,2020-05-22,5398240.0,61,False
+CU0080,Jana,Pokorný,customer80@email.cz,Pardubice,43,2023-10-23,4700390.0,62,False
+CU0081,Jan,Svoboda,customer81@email.cz,Frydek-Mistek,34,2020-12-31,4511830.0,62,False
+CU0082,David,Novák,customer82@email.cz,Brno,56,2022-06-08,5008260.0,61,False
+CU0083,Marie,Kučera,customer83@email.cz,Zlin,50,2020-08-24,5390740.0,68,False
+CU0084,Lenka,Dvořák,customer84@email.cz,Liberec,20,2022-06-12,5545670.0,69,False
+CU0085,Kateřina,Pokorný,customer85@email.cz,Kladno,65,2023-10-05,6408470.0,80,False
+CU0086,Anna,Svoboda,customer86@email.cz,Havirov,39,2023-06-30,5707470.0,73,False
+CU0087,Tomáš,Marek,customer87@email.cz,Frydek-Mistek,37,2022-11-04,6421810.0,74,False
+CU0088,Anna,Procházka,customer88@email.cz,Hradec Kralove,62,2021-08-28,7890110.0,84,False
+CU0089,Josef,Kučera,customer89@email.cz,Havirov,42,2023-10-19,6194450.0,74,False
+CU0090,Martin,Němec,customer90@email.cz,Zlin,37,2022-04-11,5074760.0,62,False
+CU0091,Jan,Černý,customer91@email.cz,Liberec,31,2022-05-30,6022950.0,66,False
+CU0092,Martina,Pokorný,customer92@email.cz,Olomouc,47,2022-06-23,5072840.0,66,False
+CU0093,Josef,Horák,customer93@email.cz,Ceske Budejovice,68,2020-12-13,7576560.0,83,False
+CU0094,Jakub,Horák,customer94@email.cz,Havirov,58,2023-06-22,6257680.0,74,False
+CU0095,Lukáš,Pokorný,customer95@email.cz,Liberec,32,2021-02-11,6935290.0,72,False
+CU0096,Petr,Dvořák,customer96@email.cz,Ceske Budejovice,57,2020-05-29,5725540.0,77,False
+CU0097,Lenka,Dvořák,customer97@email.cz,Kladno,62,2022-02-25,5285560.0,55,False
+CU0098,Lukáš,Novotný,customer98@email.cz,Havirov,62,2020-01-12,4648473.0,79,True
+CU0099,Anna,Dvořák,customer99@email.cz,Ostrava,69,2022-11-26,4987080.0,64,False
+CU0100,Kateřina,Dvořák,customer100@email.cz,Frydek-Mistek,72,2020-09-05,3517220.0,52,False

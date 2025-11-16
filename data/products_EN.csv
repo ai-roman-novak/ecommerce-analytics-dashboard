@@ -1,0 +1,26 @@
+product_id,product_name,category_id,price,cost,stock,rating,supplier
+P001,iPhone 15 Pro,C101,32990,25000,45,4.8,Apple
+P002,Samsung Galaxy S24,C101,27990,21000,67,4.6,Samsung
+P003,Google Pixel 8,C101,21990,16000,34,4.5,Google
+P004,Xiaomi 14,C101,18990,13000,89,4.4,Xiaomi
+P011,MacBook Air M3,C102,34990,28000,23,4.9,Apple
+P012,Dell XPS 15,C102,42990,35000,12,4.7,Dell
+P013,Lenovo ThinkPad X1,C102,38990,31000,18,4.6,Lenovo
+P014,ASUS ROG Gaming Laptop,C102,45990,38000,8,4.8,ASUS
+P021,AirPods Pro 2,C103,6990,5000,156,4.7,Apple
+P022,Logitech MX Master 3,C103,2490,1800,234,4.8,Logitech
+P023,USB-C Hub 7-in-1,C103,890,600,456,4.3,Generic
+P024,Wireless Keyboard,C103,1290,900,189,4.4,Logitech
+P031,DeLonghi Espresso Machine,C201,8990,6500,34,4.6,DeLonghi
+P032,Bosch Blender 1000W,C201,2990,2100,78,4.5,Bosch
+P033,Philips Air Fryer,C201,4490,3200,56,4.7,Philips
+P041,Ergonomic Office Chair,C202,5990,4200,23,4.4,IKEA
+P042,Height Adjustable Desk,C202,12990,9500,12,4.8,FlexiSpot
+P051,Garmin Smart Watch,C301,9990,7500,45,4.7,Garmin
+P052,Premium Yoga Mat,C301,890,600,234,4.5,Nike
+P053,Adjustable Dumbbells 2x20kg,C301,3490,2500,67,4.6,Bowflex
+P061,4-Person Camping Tent,C302,6990,5000,23,4.5,Coleman
+P062,Hiking Backpack 50L,C302,2990,2100,56,4.6,Osprey
+P071,Python for Data Analysis,C004,690,450,123,4.8,O'Reilly
+P072,Machine Learning Basics,C004,890,600,89,4.7,Manning
+P073,Web Development Bible,C004,790,500,67,4.6,Wiley
